@@ -43,7 +43,7 @@ This repo provisions a scalable web tier in Azure with:
 
 ## Architecture
 
-![Architecture](Project_VMSS/vmss_tf.png)
+![Architecture](vmss_tf.png)
 
 ---
 
